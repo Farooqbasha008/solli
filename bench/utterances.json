@@ -1,0 +1,313 @@
+{
+  "note": "Hand-written Tanglish test set. 'say' is what a speaker reads (and what synthesize.py sends to Bulbul). Dates in gold are offsets from the run date, so the set never expires. Keywords are the concepts a correct task title must contain.",
+  "utterances": [
+    {
+      "id": "u01",
+      "register": "Tamil-dominant",
+      "say": "நாளைக்கு காலையில 9 மணிக்கு Amma கிட்ட call பண்ணணும்",
+      "gold": {
+        "codemix": "நாளைக்கு காலையில 9 மணிக்கு Amma கிட்ட call பண்ணணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "call",
+              "amma"
+            ],
+            "date": "+1",
+            "time": "09:00",
+            "person": "Amma",
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u02",
+      "register": "Mixed",
+      "say": "டாக்டர் appointment நாளைக்கு மதியம் 2 மணிக்கு, Tambaram clinic ல",
+      "gold": {
+        "codemix": "டாக்டர் appointment நாளைக்கு மதியம் 2 மணிக்கு, Tambaram clinic ல",
+        "tasks": [
+          {
+            "keywords": [
+              "appointment"
+            ],
+            "date": "+1",
+            "time": "14:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u03",
+      "register": "Mixed",
+      "say": "சனிக்கிழமை electricity bill pay பண்ணணும், இல்லைனா cut ஆயிடும்",
+      "gold": {
+        "codemix": "சனிக்கிழமை electricity bill pay பண்ணணும், இல்லைனா cut ஆயிடும்",
+        "tasks": [
+          {
+            "keywords": [
+              "electricity",
+              "bill"
+            ],
+            "date": "next_saturday",
+            "time": null,
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u04",
+      "register": "English-heavy",
+      "say": "நாளை மறுநாள் project review, report submit பண்ணணும் 6 மணிக்கு",
+      "gold": {
+        "codemix": "நாளை மறுநாள் project review, report submit பண்ணணும் 6 மணிக்கு",
+        "tasks": [
+          {
+            "keywords": [
+              "report"
+            ],
+            "date": "+2",
+            "time": "18:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u05",
+      "register": "Mixed",
+      "say": "Suresh க்கு call பண்ணணும், urgent, promotion பத்தி பேசணும்",
+      "gold": {
+        "codemix": "Suresh க்கு call பண்ணணும், urgent, promotion பத்தி பேசணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "suresh"
+            ],
+            "date": null,
+            "time": null,
+            "person": "Suresh",
+            "priority": "high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u06",
+      "register": "Tamil-dominant",
+      "say": "நேத்து டிபன் box wash பண்ணிட்டேன், அதனால இன்னைக்கு tension இல்லை",
+      "gold": {
+        "codemix": "நேத்து டிபன் box wash பண்ணிட்டேன், அதனால இன்னைக்கு tension இல்லை",
+        "tasks": []
+      }
+    },
+    {
+      "id": "u07",
+      "register": "Mixed",
+      "say": "சாயங்காலம் 6 மணிக்கு gym போகணும்",
+      "gold": {
+        "codemix": "சாயங்காலம் 6 மணிக்கு gym போகணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "gym"
+            ],
+            "date": null,
+            "time": "18:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u08",
+      "register": "Mixed",
+      "say": "Bank க்கு போய் passbook update பண்ணணும், நாளைக்கு காலையில",
+      "gold": {
+        "codemix": "Bank க்கு போய் passbook update பண்ணணும், நாளைக்கு காலையில",
+        "tasks": [
+          {
+            "keywords": [
+              "passbook"
+            ],
+            "date": "+1",
+            "time": "09:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u09",
+      "register": "English-heavy",
+      "say": "next Monday manager கிட்ட salary hike பத்தி பேசணும்",
+      "gold": {
+        "codemix": "next Monday manager கிட்ட salary hike பத்தி பேசணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "salary",
+              "hike"
+            ],
+            "date": "next_monday",
+            "time": null,
+            "person": "manager",
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u10",
+      "register": "Tamil-dominant",
+      "say": "இரவு 8 மணிக்கு Appa கிட்ட call பண்ணணும்",
+      "gold": {
+        "codemix": "இரவு 8 மணிக்கு Appa கிட்ட call பண்ணணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "call",
+              "appa"
+            ],
+            "date": null,
+            "time": "20:00",
+            "person": "Appa",
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u11",
+      "register": "Mixed",
+      "say": "Groceries order பண்ணணும், milk and eggs, இன்று",
+      "gold": {
+        "codemix": "Groceries order பண்ணணும், milk and eggs, இன்று",
+        "tasks": [
+          {
+            "keywords": [
+              "grocery"
+            ],
+            "date": "+0",
+            "time": null,
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u12",
+      "register": "Mixed",
+      "say": "Dentist appointment cancel பண்ணணும்",
+      "gold": {
+        "codemix": "Dentist appointment cancel பண்ணணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "dentist"
+            ],
+            "date": null,
+            "time": null,
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u13",
+      "register": "Tamil-dominant",
+      "say": "வெள்ளிக்கிழமை 5 மணிக்கு Tamil class assignment submit பண்ணணும்",
+      "gold": {
+        "codemix": "வெள்ளிக்கிழமை 5 மணிக்கு Tamil class assignment submit பண்ணணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "assignment"
+            ],
+            "date": "next_friday",
+            "time": "17:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u14",
+      "register": "Mixed",
+      "say": "10 நிமிஷத்துல standup meeting இருக்கு, join ஆகணும், urgent",
+      "gold": {
+        "codemix": "10 நிமிஷத்துல standup meeting இருக்கு, join ஆகணும், urgent",
+        "tasks": [
+          {
+            "keywords": [
+              "standup"
+            ],
+            "date": null,
+            "time": null,
+            "person": null,
+            "priority": "high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u15",
+      "register": "Mixed",
+      "say": "Ravi Anna கிட்ட bike key கொடுக்கணும், நாளைக்கு",
+      "gold": {
+        "codemix": "Ravi Anna கிட்ட bike key கொடுக்கணும், நாளைக்கு",
+        "tasks": [
+          {
+            "keywords": [
+              "key"
+            ],
+            "date": "+1",
+            "time": null,
+            "person": "Ravi Anna",
+            "priority": "normal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "u16",
+      "register": "Mixed",
+      "say": "சாயங்காலம் 6 மணிக்கு Amma கூப்பிடணும், and chemist கிட்ட medicine வாங்கணும்",
+      "gold": {
+        "codemix": "சாயங்காலம் 6 மணிக்கு Amma கூப்பிடணும், and chemist கிட்ட medicine வாங்கணும்",
+        "tasks": [
+          {
+            "keywords": [
+              "call",
+              "amma"
+            ],
+            "date": null,
+            "time": "18:00",
+            "person": "Amma",
+            "priority": "normal"
+          },
+          {
+            "keywords": [
+              "medicine"
+            ],
+            "date": null,
+            "time": "18:00",
+            "person": null,
+            "priority": "normal"
+          }
+        ]
+      }
+    }
+  ]
+}
