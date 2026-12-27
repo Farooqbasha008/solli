@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+bench/audio/*.wav
+bench/audio/*.webm
+bench/results.json
+.DS_Store
