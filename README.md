@@ -6,6 +6,9 @@ Most speech tools treat code-mixed speech as an accent problem to smooth away. I
 
 Built for the **Sarvam Year-End Hackathon**, on the **Stop Procrastinating** track.
 
+**Demo video (45 s):** https://drive.google.com/file/d/1ihYTNar5GIQzZvXK_LKqFpiajjSmpxvY/view
+**Live app:** https://solli-alpha.vercel.app
+
 ## What happens when you press the mic
 
 1. **Saaras v4** transcribes the clip in `codemix` mode: Tamil words stay in Tamil script, English words stay in Latin script, numbers come back as digits.
